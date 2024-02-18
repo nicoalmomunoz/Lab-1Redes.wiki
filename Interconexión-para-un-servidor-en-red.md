@@ -1,9 +1,9 @@
 ![](https://github.com/nicoalmomunoz/Lab-1Redes/blob/main/logo_sabana.png)
 ## Lab#1 - Red - Interconexión
 ### Integrantes: 
-//Santiago Sabogal Millan
-Nicolas Almonacid
-Tomás Londoño
+Santiago Sabogal Millan (0000288117)
+Nicolas Almonacid Muñoz (0000293190)
+Tomás Londoño Mora (0000123585)
 
 ## Índice
 1. Introducción
