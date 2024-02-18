@@ -1,2 +1,30 @@
-Welcome to the Lab-1Redes wiki!
-Hola
+# Universidad de La Sabana
+## Lab#1 - Red - Interconexión
+### Integrantes: Santiago Sabogal Millan, Nicolas Almonacid, Tomás
+
+## Índice
+1. Introducción
+2. Objetivo
+3. Desarrollo de la solución
+4. Desafíos
+5. Conclusiones
+6. Referencias
+
+## 1. Introducción
+Para aplicar los conocimientos de redes, es primordial realizar un ejercicio que involucre la resolución de un problema relacionado con ello; no solamente para reforzar las habilidades con el manejo de redes, sino hacer práctica del ejercicio de resolución de problemas y, por ende, ingeniería. Para esta práctica de laboratorio, se buscó resolver un problema que abarque el concepto de redes dentro de un ámbito doméstico usando el software _Cisco Packet Tracer_ para modelar una posible solución.
+
+## 2. Objetivo
+Este laboratorio tuvo como fin responder a la pregunta: **¿Cómo permitir a Anita González y sus familiares naveguen por la página Web netflix.com, desde su casa, desde sus computadores personales y teléfonos celulares, utilizando una red y comunicación de datos?.** Para ello, fue necesario tener un concepto base acerca de que son las redes domésticas y el entorno de comunicación que existe entre terminales (celulares, PCs, etc) y servidores.
+
+## 3. Desarrollo de la solución
+Para nuestra solución, planteamos un modelo lógico en el software, en el cual representábamos una red local inalámbrica (WLAN), siendo la casa de Anita González y la asociábamos al Wide Area Network (WAN) para, finalmente, conectarla a través de una conexión ISP al servidor de netflix.com.
+
+## 4. Desafíos
+Para este ejercicio, fue necesario reforzar el conocimiento acerca de los tipos de redes, los elementos intermediarios y las funciones que ofrece el software para la resolución de problemas.
+
+## 5. Conclusiones
+Para concluir, el problema planteado pudo ser resuelto de una manera sencilla y efectiva. Al plantear la solución, nos enfrentamos a distintos problemas como el poco conocimiento que teníamos sobre redes e intermediarios y el uso eficiente del programa _Cisco Packet Tracer_, los cuales fueron resueltos consultando con fuentes acerca del funcionamiento del software. Nuestro laboratorio no solo nos ayudó a reforzar conceptos de redes, sino que nos dio un caso de la vida real en los que se aplican esos conceptos.
+
+## 7. Referencias
+
+
