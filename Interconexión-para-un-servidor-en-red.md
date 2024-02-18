@@ -1,7 +1,7 @@
 ![](https://github.com/nicoalmomunoz/Lab-1Redes/blob/main/logo_sabana.png)
 ## Lab#1 - Red - Interconexión
 ### Integrantes: 
-Santiago Sabogal Millan
+//Santiago Sabogal Millan
 Nicolas Almonacid
 Tomás Londoño
 
