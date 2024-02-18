@@ -3,7 +3,7 @@
 ### Integrantes: 
 * Santiago Sabogal Millan (0000288117)
 * Nicolas Almonacid Muñoz (0000293190)
-* Tomás Londoño Mora (0000123585)
+* Tomás Londoño Gutierrez (0000291511)
 
 ## Índice
 1. Introducción
