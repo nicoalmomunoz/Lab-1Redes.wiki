@@ -33,6 +33,7 @@ Para concluir, el problema planteado pudo ser resuelto de una manera sencilla y 
 
 ## 7. Referencias
 [1] Cisco Packet Tracer, versión 8.2.1, Cisco Systems, San Jose, CA, 2019.
+
 [2] J. Lopez, "¿Cómo funciona Internet?," Blog Think Big, 2022. [En línea]. Disponible: https://blogthinkbig.com/como-funciona-internet. [Accedido: febrero 16, 2024].
 
 
