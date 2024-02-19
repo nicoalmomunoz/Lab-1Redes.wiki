@@ -21,6 +21,8 @@ Este laboratorio tuvo como fin responder a la pregunta: **¿Cómo permitir a Ani
 
 ## 3. Desarrollo de la solución
 Para nuestra solución, planteamos un modelo lógico en el software, en el cual representábamos una red local inalámbrica (WLAN), siendo la casa de Anita González y la asociábamos al Wide Area Network (WAN) para, finalmente, conectarla a través de una conexión ISP al servidor de netflix.com.
+![](https://github.com/nicoalmomunoz/Lab-1Redes/blob/main/wiki_imagenes/Captura%20de%20pantalla%202024-02-18%20191614.png)
+
 
 ## 4. Desafíos
 Para este ejercicio, fue necesario reforzar el conocimiento acerca de los tipos de redes, los elementos intermediarios y las funciones que ofrece el software para la resolución de problemas.
