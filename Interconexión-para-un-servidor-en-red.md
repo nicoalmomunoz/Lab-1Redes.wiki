@@ -21,6 +21,7 @@ Este laboratorio tuvo como fin responder a la pregunta: **¿Cómo permitir a Ani
 
 ## 3. Desarrollo de la solución
 Para nuestra solución, planteamos un modelo lógico en el software, en el cual representábamos una red local inalámbrica (WLAN), siendo la casa de Anita González y la asociábamos al Wide Area Network (WAN) para, finalmente, conectarla a través de una conexión ISP al servidor de netflix.com.
+En resumen, cuando se quiere _stremear_, las terminales envían una solicitud que viaja por el aire o el cable LAN/ethernet hasta el Router, el cual está conectado a un modem 
 ![Logical](https://github.com/nicoalmomunoz/Lab-1Redes/blob/main/wiki_imagenes/Captura%20de%20pantalla%202024-02-18%20191614.png)
 ![Physical](https://github.com/nicoalmomunoz/Lab-1Redes/blob/main/wiki_imagenes/Captura%20de%20pantalla%202024-02-18%20191647.png)
 
